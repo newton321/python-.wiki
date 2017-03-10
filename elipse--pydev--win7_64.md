@@ -1,4 +1,4 @@
-1.python
+1.python http://www.cnblogs.com/windinsky/archive/2012/09/20/2695520.html
 2.jdk
 3.eclipse
 4.pydev
